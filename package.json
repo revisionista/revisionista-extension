@@ -4,8 +4,8 @@
   "version": "1.1.0",
   "description": "Revisionista WebExtension",
   "devDependencies": {
-    "@babel/eslint-parser": "^7.28.6",
-    "eslint": "^9.39.4",
+    "@babel/eslint-parser": "^8.0.7",
+    "eslint": "^10.13.0",
     "isomorphic-fetch": "^3.0.0",
     "fetch-retry": "^6.0.0",
     "tldjs": "^2.3.2",
@@ -33,5 +33,8 @@
     "news",
     "revisions"
   ],
-  "homepage": "https://revisionista.pt"
+  "homepage": "https://revisionista.pt",
+  "allowScripts": {
+    "tldjs@2.3.2": true
+  }
 }
